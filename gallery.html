@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Gallery - Dream Travels</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f8fafc;
+    }
+
+    header {
+      background: linear-gradient(45deg, #007bff, #00b4d8);
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      font-size: 16px;
+      color: #02161d;
+    }
+
+    .gallery-container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 30px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      text-align: center;
+      padding: 8px 0;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dream Travels Gallery</h1>
+    <p>Explore India's Most Beautiful Travel Destinations</p>
+    
+  </header>
+
+  
+
+  <div class="gallery-container">
+    <div class="gallery-item">
+      <img src="grp.jpg" alt="Gwalior fair">
+      <div class="caption">Gwalior fair</div>
+    </div>
+    <div class="gallery-item">
+      <img src="squ.jpg" alt="">
+      <div class="caption">Airport</div>
+    </div>
+    <div class="gallery-item">
+      <img src="ganesh.jpg" alt="Jaipur Fort">
+      <div class="caption">Jaipur Fort</div>
+    </div>
+    <div class="gallery-item">
+      <img src="d.jpg" alt="Kerala Backwaters">
+      <div class="caption">Kerala Backwaters</div>
+    </div>
+    <div class="gallery-item">
+      <img src="s2.jpg" alt="Taj Mahal">
+      <div class="caption">Taj Mahal</div>
+    </div>
+    <div class="gallery-item">
+      <img src="s3.jpg" alt="Rajasthan Desert">
+      <div class="caption">Rajasthan Desert</div>
+    </div>
+  </div>
+ 
+
+  
+
+</body>
+</html>

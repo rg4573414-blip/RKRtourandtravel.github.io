@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #2ac1e7;
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .form-box {
+            width: 400px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            margin-top: 5px;
+            margin-bottom: 18px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #28a745;
+            font-size: 18px;
+            border: none;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e7e34;
+        }
+    </style>
+
+</head>
+<body>
+
+<h2>Payment Form</h2>
+
+<div class="form-box">
+
+<form action="payment.php" method="POST">
+
+    <label>Full Name:</label>
+    <input type="text" name="fullname" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Amount (₹):</label>
+    <input type="number" name="amount" required>
+
+    <label>Payment Method:</label>
+    <select name="method" required>
+        <option value="">Select</option>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>UPI</option>
+        <option>Net Banking</option>
+    </select>
+
+    <label>Transaction ID:</label>
+    <input type="text" name="transaction_id" required>
+
+    <button type="submit">Pay Now</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

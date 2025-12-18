@@ -1,0 +1,14 @@
+
+            
+
+    body{
+        background-color: aqua;
+        text-align: center;
+        border: 2px solid black;
+        padding: 20px 100px;
+        
+    }
+    button{
+        background: linear-gradient(rgb(11, 121, 231),rgb(0, 251, 255));
+    }
+    

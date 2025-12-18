@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages in India | Dream Travels</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #0078ff, #00c6ff);
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0078ff;
+      margin: 0 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff6600;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1400&q=60') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+    }
+
+    .packages {
+      padding: 60px 80px;
+      text-align: center;
+    }
+
+    .packages h2 {
+      color: #0078ff;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .package-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .package {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .package:hover {
+      transform: translateY(-10px);
+    }
+
+    .package img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .package-content {
+      padding: 20px;
+    }
+
+    .package-content h3 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .package-content p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .price {
+      color: #0078ff;
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background: #0078ff;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff6600;
+    }
+
+    footer {
+      background-color: #0078ff;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Dream Travels</header>
+
+  <nav>
+    <a href="homepage.html">Home</a>
+    <a href="aboutpage.html">about Us</a>
+    <a href="tourpack.html" style="color:#ff6600;">Packages</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Tour Packages in India</h1>
+    <p>Discover India’s most beautiful destinations with our affordable packages.</p>
+  </div>
+
+  <section class="packages">
+    <h2>Popular Packages</h2>
+
+    <div class="package-container">
+
+      <div class="package">
+        <img src="goa.jpg" alt="Goa Beach">
+        <div class="package-content">
+          <h3>Goa Beach Paradise</h3>
+          <p>Enjoy sunny beaches, nightlife, and water sports in Goa. Perfect for friends and families.</p>
+          <p><b>Duration:</b> 5 Days / 4 Nights</p>
+          <p class="price">₹18,999 per person</p>
+          <a href="goa.html" class="btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="package">
+        <img src="k2.cms" alt="Kashmir">
+        <div class="package-content">
+          <h3>Kashmir Heaven Tour</h3>
+          <p>Experience the natural beauty of Srinagar, Gulmarg, and Pahalgam with cozy stays.</p>
+          <p><b>Duration:</b> 6 Days / 5 Nights</p>
+          <p class="price">₹25,499 per person</p>
+          <a href="kashmir.html" class="btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="package">
+        <img src="jaipur.jpg" alt="Rajasthan">
+        <div class="package-content">
+          <h3>Royal Rajasthan Tour</h3>
+          <p>Explore Jaipur, Udaipur & Jodhpur — the land of forts, palaces, and royal heritage.</p>
+          <p><b>Duration:</b> 7 Days / 6 Nights</p>
+          <p class="price">₹21,999 per person</p>
+          <a href="rajasthan.html" class="btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="package">
+        <img src="kerala.jpg" alt="Kerala">
+        <div class="package-content">
+          <h3>Magical Kerala Backwaters</h3>
+          <p>Relax in houseboats, explore tea gardens and beaches in God’s Own Country.</p>
+          <p><b>Duration:</b> 6 Days / 5 Nights</p>
+          <p class="price">₹24,999 per person</p>
+          <a href="kelara.html" class="btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="package">
+        <img src="himalya.jpg" alt="Himachal">
+        <div class="package-content">
+          <h3>Himachal Adventure Tour</h3>
+          <p>Experience snow, adventure sports, and scenic mountain views in Manali & Shimla.</p>
+          <p><b>Duration:</b> 5 Days / 4 Nights</p>
+          <p class="price">₹19,499 per person</p>
+          <a href="himachal.html" class="btn">View Details</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Dream Travels | Designed by R.K.R
+  </footer>
+
+  <script>
+    // Smooth appearance animation
+    document.addEventListener("scroll", () => {
+      document.querySelectorAll(".package").forEach(pkg => {
+        const rect = pkg.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          pkg.style.opacity = 1;
+          pkg.style.transform = "translateY(0)";
+        }
+      });
+    });
+
+    document.querySelectorAll(".package").forEach(pkg => {
+      pkg.style.opacity = 0;
+      pkg.style.transform = "translateY(30px)";
+      pkg.style.transition = "all 0.8s ease";
+    });
+  </script>
+
+</body>
+</html>

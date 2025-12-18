@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(17, 255, 0, 0.319),rgb(255, 204, 0));
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 30px auto;
+            background: #05cac3;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(225, 13, 13, 0.2);
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="number"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #0099ff;
+            border: none;
+            font-size: 18px;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Tour Booking Form</h2>
+    
+
+
+
+<div class="form-container">
+
+<form action="booking.php" method="POST">
+
+    <label>Destination:</label>
+    <select name="destination" required>
+        <option value="">Select Destination</option>
+        <option value="Goa">Goa</option>
+        <option value="Kerala">Kerala</option>
+        <option value="Rajasthan">Rajasthan</option>
+        <option value="Himachal">Himachal</option>
+        <option value="Kashmir">Kashmir</option>
+    </select>
+
+    <label>Travel Date:</label>
+    <input type="date" name="date" required>
+
+    <label>No. of People:</label>
+    <input type="number" name="people" required>
+
+    <label>Full Name:</label>
+    <input type="text" name="fullname" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Phone:</label>
+    <input type="text" name="phone" required>
+
+    <button type="submit">Submit Booking</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
